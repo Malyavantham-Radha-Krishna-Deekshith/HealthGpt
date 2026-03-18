@@ -7,7 +7,7 @@ from langchain.chains import RetrievalQA
 from langchain_community.vectorstores import FAISS
 from langchain_core.prompts import PromptTemplate
 from langchain_huggingface import HuggingFaceEndpoint
-#dotenv.load_dotenv()
+dotenv.load_dotenv()
 
 DB_FAISS_PATH = "vectorstore/db_faiss"
 
@@ -62,7 +62,7 @@ def main():
         Start the answer directly. No small talk please.
         """
         
-        HUGGINGFACE_REPO_ID = "mistralai/Mistral-7B-Instruct-v0.3"
+        HUGGINGFACE_REPO_ID = "google/flan-t5-base"
         HF_TOKEN=os.getenv("HF_TOKEN")  # Use os.getenv for safer environment variable access
         
         if not HF_TOKEN:
