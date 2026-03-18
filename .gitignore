@@ -33,7 +33,15 @@ __pypackages__/
 /vectorstore/
 /vectorstore/**
 
-# Local files
+# ML / AI files
+*.faiss
+*.pkl
+*.pt
+*.bin
+*.h5
+*.onnx
+
+# Local databases
 *.sqlite
 *.db
 
@@ -46,6 +54,10 @@ Pipfile.lock
 # OS generated
 Thumbs.db
 
-# Ignore secrets and credentials
+# Secrets
+.env
 *.env
 *.pem
+
+# Optional: datasets
+*.pdf
